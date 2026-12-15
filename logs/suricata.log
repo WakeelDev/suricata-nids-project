@@ -1,0 +1,112 @@
+[5855 - Suricata-Main] 2026-11-29 11:13:14 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[5855 - Suricata-Main] 2026-11-29 11:13:14 Info: cpu: CPUs/cores online: 2
+[5855 - Suricata-Main] 2026-11-29 11:13:14 Info: suricata: Setting engine mode to IDS mode by default
+[5855 - Suricata-Main] 2026-11-29 11:13:14 Info: exception-policy: master exception-policy set to: auto
+[5855 - Suricata-Main] 2026-11-29 11:13:14 Info: suricata: Preparing unexpected signal handling
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: conf: Running in live mode, activating unix socket
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: logopenfile: fast output device (regular) initialized: fast.log
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: logopenfile: stats output device (regular) initialized: stats.log
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0 rules skipped
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: detect: 3 signatures processed. 1 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: unix-manager: created socket directory /var/run/suricata/
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported
+[5855 - Suricata-Main] 2026-11-29 11:13:15 Info: runmodes: lo: creating 2 threads
+[5877 - W#01-lo] 2026-11-29 11:13:15 Info: ioctl: lo: MTU 65536
+[5855 - Suricata-Main] 2026-11-29 11:13:22 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[5855 - Suricata-Main] 2026-11-29 11:21:38 Notice: suricata: Signal Received.  Stopping engine.
+[5855 - Suricata-Main] 2026-11-29 11:21:41 Info: suricata: time elapsed 505.824s
+[5855 - Suricata-Main] 2026-11-29 11:21:45 Info: counters: Alerts: 2
+[5876 - US] 2026-11-29 11:21:45 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket' closed
+[5855 - Suricata-Main] 2026-11-29 11:21:45 Notice: device: lo: packets: 480, drops: 0 (0.00%), invalid chksum: 0
+[5855 - Suricata-Main] 2026-11-29 11:21:45 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported
+[6317 - Suricata-Main] 2026-11-29 11:30:11 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[6317 - Suricata-Main] 2026-11-29 11:30:11 Info: cpu: CPUs/cores online: 2
+[6317 - Suricata-Main] 2026-11-29 11:30:11 Info: suricata: Setting engine mode to IDS mode by default
+[6317 - Suricata-Main] 2026-11-29 11:30:11 Info: exception-policy: master exception-policy set to: auto
+[6317 - Suricata-Main] 2026-11-29 11:30:11 Info: suricata: Preparing unexpected signal handling
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: conf: Running in live mode, activating unix socket
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: logopenfile: fast output device (regular) initialized: fast.log
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: logopenfile: stats output device (regular) initialized: stats.log
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0 rules skipped
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: detect: 3 signatures processed. 1 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported
+[6317 - Suricata-Main] 2026-11-29 11:30:12 Info: runmodes: lo: creating 2 threads
+[6319 - W#01-lo] 2026-11-29 11:30:12 Info: ioctl: lo: MTU 65536
+[6317 - Suricata-Main] 2026-11-29 11:30:13 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[6317 - Suricata-Main] 2026-11-29 11:31:28 Notice: suricata: Signal Received.  Stopping engine.
+[6317 - Suricata-Main] 2026-11-29 11:31:28 Info: suricata: time elapsed 76.470s
+[6317 - Suricata-Main] 2026-11-29 11:31:29 Info: counters: Alerts: 1
+[6318 - US] 2026-11-29 11:31:29 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket' closed
+[6317 - Suricata-Main] 2026-11-29 11:31:29 Notice: device: lo: packets: 72, drops: 0 (0.00%), invalid chksum: 0
+[6317 - Suricata-Main] 2026-11-29 11:31:29 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: cpu: CPUs/cores online: 2
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: suricata: Setting engine mode to IDS mode by default
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: exception-policy: master exception-policy set to: auto
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: suricata: Preparing unexpected signal handling
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: conf: Running in live mode, activating unix socket
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: logopenfile: fast output device (regular) initialized: fast.log
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: logopenfile: stats output device (regular) initialized: stats.log
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0 rules skipped
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: detect: 3 signatures processed. 1 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: unix-manager: created socket directory /var/run/suricata/
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported
+[5427 - Suricata-Main] 2026-12-03 07:47:46 Info: runmodes: lo: creating 2 threads
+[5429 - W#01-lo] 2026-12-03 07:47:47 Info: ioctl: lo: MTU 65536
+[5427 - Suricata-Main] 2026-12-03 07:47:49 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[5427 - Suricata-Main] 2026-12-03 08:02:12 Notice: suricata: Signal Received.  Stopping engine.
+[5427 - Suricata-Main] 2026-12-03 08:02:12 Info: suricata: time elapsed 865.868s
+[5427 - Suricata-Main] 2026-12-03 08:02:22 Info: counters: Alerts: 0
+[5428 - US] 2026-12-03 08:02:22 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket' closed
+[5427 - Suricata-Main] 2026-12-03 08:02:22 Notice: device: lo: packets: 138, drops: 0 (0.00%), invalid chksum: 0
+[5427 - Suricata-Main] 2026-12-03 08:02:22 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: cpu: CPUs/cores online: 2
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: suricata: Setting engine mode to IDS mode by default
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: exception-policy: master exception-policy set to: auto
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: suricata: Preparing unexpected signal handling
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: conf: Running in live mode, activating unix socket
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: logopenfile: fast output device (regular) initialized: fast.log
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: logopenfile: stats output device (regular) initialized: stats.log
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0 rules skipped
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: detect: 3 signatures processed. 1 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported
+[6125 - Suricata-Main] 2026-12-03 08:04:22 Info: runmodes: lo: creating 2 threads
+[6127 - W#01-lo] 2026-12-03 08:04:22 Info: ioctl: lo: MTU 65536
+[6125 - Suricata-Main] 2026-12-03 08:04:24 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: cpu: CPUs/cores online: 2
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: suricata: Setting engine mode to IDS mode by default
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: exception-policy: master exception-policy set to: auto
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: suricata: Preparing unexpected signal handling
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: conf: Running in live mode, activating unix socket
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: logopenfile: fast output device (regular) initialized: fast.log
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: logopenfile: stats output device (regular) initialized: stats.log
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0 rules skipped
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: detect: 3 signatures processed. 1 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: unix-manager: created socket directory /var/run/suricata/
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported
+[8362 - Suricata-Main] 2026-12-14 18:29:11 Info: runmodes: lo: creating 2 threads
+[8364 - W#01-lo] 2026-12-14 18:29:11 Info: ioctl: lo: MTU 65536
+[8362 - Suricata-Main] 2026-12-14 18:29:13 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[8362 - Suricata-Main] 2026-12-14 18:35:20 Notice: suricata: Signal Received.  Stopping engine.
+[8362 - Suricata-Main] 2026-12-14 18:35:20 Info: suricata: time elapsed 369.390s
+[8362 - Suricata-Main] 2026-12-14 18:35:21 Info: counters: Alerts: 3
+[8363 - US] 2026-12-14 18:35:21 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket' closed
+[8362 - Suricata-Main] 2026-12-14 18:35:21 Notice: device: lo: packets: 3240, drops: 0 (0.00%), invalid chksum: 0
+[8362 - Suricata-Main] 2026-12-14 18:35:21 Warning: ioctl: lo: failed to set SIOCETHTOOL ioctl: Operation not supported

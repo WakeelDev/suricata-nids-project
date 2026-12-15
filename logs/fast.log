@@ -1,0 +1,35 @@
+11/29/2026-11:15:52.732085  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 192.168.56.101:8 -> 192.168.56.101:0
+11/29/2026-11:15:55.378434  [**] [1:1000002:1] LOCAL TEST 2 - TCP SYN Port Probe [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.101:59508 -> 192.168.56.101:8085
+11/29/2026-11:31:01.255154  [**] [1:1000003:1] LOCAL TEST 3 - Suspicious HTTP /admin Access [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.101:37134 -> 192.168.56.101:8080
+12/03/2026-08:04:32.583721  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 192.168.56.101:8 -> 192.168.56.101:0
+12/03/2026-08:43:42.828390  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:42.828422  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:42.828467  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:42.847537  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:42.847566  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:42.848154  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:42.848171  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:42.848263  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:42.848281  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.148531  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.149239  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.149270  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.149434  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.149454  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.150202  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.150244  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.178149  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.178210  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.178253  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.178267  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.178300  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.178312  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.178789  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.180044  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.180079  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.180196  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.196621  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/03/2026-08:43:43.196647  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 127.0.0.53:3 -> 127.0.0.1:3
+12/14/2026-18:29:17.814993  [**] [1:1000001:1] LOCAL TEST 1 - ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 192.168.56.101:8 -> 192.168.56.101:0
+12/14/2026-18:31:49.991042  [**] [1:1000002:1] LOCAL TEST 2 - TCP SYN Port Probe [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.101:46166 -> 192.168.56.101:8084
+12/14/2026-18:31:50.088247  [**] [1:1000003:1] LOCAL TEST 3 - Suspicious HTTP /admin Access [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.101:60520 -> 192.168.56.101:8080
