@@ -35,18 +35,17 @@ ids-project/
 ├── scripts/
 │   └── dashboard.py        # Web-based Alert & Severity Dashboard (:8501)
 └── .gitignore              # Excludes large .pcap files and Python/OS clutter
+```
 
 ## Prerequisites
 
-* **OS:** Ubuntu Linux (tested on VirtualBox VM `192.168.56.101`)
-* **Tools:**
-* `suricata` (tested with Suricata 8.0.8)
-* `tcpdump`
-* `wireshark`
-* `python3` (standard library only; no external `pip` packages required)
-* `curl` & `iputils-ping`
-
-
+- **OS:** Ubuntu Linux (tested on VirtualBox VM `192.168.56.101`)
+- **Tools:**
+  - `suricata` (tested with Suricata 8.0.8)
+  - `tcpdump`
+  - `wireshark`
+  - `python3` (standard library only; no external `pip` packages required)
+  - `curl` & `iputils-ping`
 
 ---
 
@@ -68,9 +67,7 @@ ids-project/
 cd ~/ids-project
 cat rules/local.rules
 sudo suricata -T -c /etc/suricata/suricata.yaml -S ~/ids-project/rules/local.rules
-
 ```
-
 ### 2. Run Live Capture, Sensor & Test Traffic (4 Terminals)
 
 * **Terminal 1 — Start Target HTTP Server (Port `8080`):**
