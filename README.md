@@ -193,12 +193,3 @@ cd ~/ids-project
 nano README.md
 
 ```
-
-Paste the Markdown above into `README.md`, save and exit (`Ctrl+O`, **Enter**, `Ctrl+X`), then commit and push it to GitHub:
-
-```bash
-git add README.md
-git commit -m "Add project README documentation"
-git push
-
-```
