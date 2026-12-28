@@ -1,4 +1,4 @@
-Here is a clean, ready-to-use `README.md` tailored to your exact repository structure, ruleset, workflow, and dashboard, followed by the commands to add and push it to GitHub.
+
 
 ```markdown
 # Suricata NIDS — Network Intrusion Detection & Alert Dashboard
