@@ -171,15 +171,3 @@ firefox [http://127.0.0.1:8501](http://127.0.0.1:8501) &
 This project was developed for academic and educational network security demonstration purposes.
 
 ```
-
----
-
-### How to Add & Push `README.md` to Your GitHub Repo
-
-Run these commands in your Ubuntu terminal inside `~/ids-project`:
-
-```bash
-cd ~/ids-project
-nano README.md
-
-```
